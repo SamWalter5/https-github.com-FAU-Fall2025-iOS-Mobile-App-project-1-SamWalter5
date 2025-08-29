@@ -1,6 +1,9 @@
 Samantha Walter 
 Z23720185
 
+Lab 1 Preview
+![Task Squirrels Demo](Lab1_Video.gif)
+
 Task Squirrels
 
 Unit 1 Lab – iOS Development
