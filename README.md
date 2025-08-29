@@ -1,3 +1,6 @@
+Samantha Walter 
+Z23720185
+
 Task Squirrels
 
 Unit 1 Lab – iOS Development
